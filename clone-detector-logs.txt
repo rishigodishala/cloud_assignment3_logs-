@@ -1,0 +1,135 @@
+clone-detector-1  | 2025-11-08T00:48:45.906774880Z WARNING: random-uuid already refers to: #'clojure.core/random-uuid in namespace: monger.util, being replaced by: #'monger.util/random-uuid
+clone-detector-1  | 2025-11-08T00:48:45.906774880Z Clearing database...
+clone-detector-1  | Inserted status update: Clearing database...
+clone-detector-1  | 2025-11-08T00:48:46.230945547Z Reading and Processing files...
+clone-detector-1  | Inserted status update: Reading and Processing files...
+clone-detector-1  | 2025-11-08T00:48:54.212304800Z Processing 163589 files...
+clone-detector-1  | Inserted status update: Processing 163589 files...
+clone-detector-1  | 2025-11-08T00:48:54.231849550Z Storing files...
+clone-detector-1  | Inserted status update: Storing files...
+clone-detector-1  | 2025-11-08T00:49:52.271261341Z Storing chunks of size 20 ...
+clone-detector-1  | Inserted status update: Storing chunks of size 20 ...
+clone-detector-1  | 2025-11-08T01:34:50.730963215Z Creating chunks index...
+clone-detector-1  | Inserted status update: Creating chunks index...
+clone-detector-1  | Ensuring index on chunks.chunkHash...
+clone-detector-1  | 2025-11-08T01:35:34.495049597Z Identifying Clone Candidates...
+clone-detector-1  | Inserted status update: Identifying Clone Candidates...
+clone-detector-1  | 2025-11-08T03:15:48.974403838Z Found 586086 candidates
+clone-detector-1  | Inserted status update: Found 586086 candidates
+clone-detector-1  | 2025-11-08T03:15:49.019662672Z Creating candidates index...
+clone-detector-1  | Inserted status update: Creating candidates index...
+clone-detector-1  | Ensuring index on candidates.instances.fileName...
+clone-detector-1  | 2025-11-08T03:15:52.765224673Z Expanding Candidates...
+clone-detector-1  | Inserted status update: Expanding Candidates...
+clone-detector-1  | 2025-11-08T03:19:16.173738462Z Summary
+clone-detector-1  | Inserted status update: Summary
+clone-detector-1  | db contains 163589 files
+clone-detector-1  | db contains 18211863 chunks
+clone-detector-1  | db contains 0 candidates
+clone-detector-1  | db contains 24961 clones
+clone-detector-1  | db contains 10 statusUpdates
+{
+  _id: ObjectId('690e93b4dd509b5910504717'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('108'),
+  endLine: Long('131'),
+  chunkHash: '5a62772377c3494031615ac226dd20ab'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504718'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('109'),
+  endLine: Long('132'),
+  chunkHash: '615d6ae51c98a5df7f056f1ef7ff23fb'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504719'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('110'),
+  endLine: Long('133'),
+  chunkHash: 'f12a593c1a71b36374da077315bc8e78'
+}
+{
+  _id: ObjectId('690e93b4dd509b591050471a'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('111'),
+  endLine: Long('134'),
+  chunkHash: '6831480ef4b5ad29eee24e74716b82a8'
+}
+{
+  _id: ObjectId('690e93b4dd509b591050471b'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('113'),
+  endLine: Long('136'),
+  chunkHash: '2f92333a2bf927860aa4203686677c0d'
+}
+{
+  _id: ObjectId('690e93b4dd509b591050471c'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('114'),
+  endLine: Long('137'),
+  chunkHash: '15870f6a0d3f901a36077d2b7fcfd128'
+}
+{
+  _id: ObjectId('690e93b4dd509b591050471d'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('115'),
+  endLine: Long('138'),
+  chunkHash: '0d174a288a5d1bd068b54d175bd225ab'
+}
+{
+  _id: ObjectId('690e93b4dd509b591050471e'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('116'),
+  endLine: Long('140'),
+  chunkHash: '36d28770f0bc259c7a8d1fe1996471d2'
+}
+{
+  _id: ObjectId('690e93b4dd509b591050471f'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('117'),
+  endLine: Long('141'),
+  chunkHash: 'e6bf4ff349b537a22fa6ab08fd21970e'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504720'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('118'),
+  endLine: Long('143'),
+  chunkHash: '6616b5b3b22741e7b9d03e3cf6dc4c3b'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504721'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('120'),
+  endLine: Long('144'),
+  chunkHash: '7a92560f90aaa529b34b98369c01cc21'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504722'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('122'),
+  endLine: Long('145'),
+  chunkHash: '2c78cc1c092b6d2b21dbbf914ba75d92'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504723'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('124'),
+  endLine: Long('146'),
+  chunkHash: '11f79f84057f7519ced4adf142941d89'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504724'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('125'),
+  endLine: Long('147'),
+  chunkHash: 'd821bfac3291f3ba042407959942cd84'
+}
+{
+  _id: ObjectId('690e93b4dd509b5910504725'),
+  fileName: '/QualitasCorpus/QualitasCorpus-20130901r/Systems/jruby/jruby-1.5.2/src/jruby-1.5.2/src/org/jruby/RubyString.java',
+  startLine: Long('126'),
+  endLine: Long('149'),
+  chunkHash: 'b14c57ec0a23e0ca293d8c806b30bb02'
+}
